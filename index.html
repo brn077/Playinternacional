@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#041b16">
 <meta name="description" content="365 Internacional — emoção esportiva, informações e eventos.">
-<title>365 Internacional | Bônus especial</title>
+<title>365 Internacional | Voltamos mais fortes que nunca</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -60,7 +60,7 @@ body{display:flex;align-items:center;justify-content:center}
 
 /* Faixa de informação e rodapé */
 .risk{position:absolute;z-index:2;left:calc(var(--u)*5);right:calc(var(--u)*5);bottom:calc(var(--u)*19);padding:calc(var(--u)*2.2) calc(var(--u)*3);border-left:calc(var(--u)*.8) solid var(--gold);background:rgba(1,16,12,.82);color:#d8e3dc;font-size:calc(var(--u)*2.25);line-height:1.38;text-align:center;backdrop-filter:blur(8px)}
-footer{position:absolute;z-index:4;left:0;right:0;bottom:0;min-height:calc(var(--u)*18);padding:calc(var(--u)*2.3) calc(var(--u)*4) calc(var(--u)*2);background:rgba(1,14,10,.97);border-top:1px solid rgba(255,255,255,.13)}
+footer{position:absolute;z-index:4;left:0;right:0;bottom:0;min-height:calc(var(--u)*13);padding:calc(var(--u)*2.3) calc(var(--u)*4) calc(var(--u)*2);background:rgba(1,14,10,.97);border-top:1px solid rgba(255,255,255,.13)}
 .legal{display:flex;align-items:center;justify-content:center;gap:calc(var(--u)*2);font-size:calc(var(--u)*2.05);line-height:1.25;color:#cbd6d0;text-align:left}
 .age{flex:none;padding:calc(var(--u)*.7) calc(var(--u)*1.3);border:1px solid rgba(255,255,255,.55);font-size:calc(var(--u)*2.3);font-weight:900;color:#fff}
 .links{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:calc(var(--u)*.4) calc(var(--u)*3.1);margin-top:calc(var(--u)*1.5)}
@@ -89,13 +89,19 @@ footer{position:absolute;z-index:4;left:0;right:0;bottom:0;min-height:calc(var(-
 .countdown{margin:calc(var(--u)*.9) auto calc(var(--u)*1);padding:calc(var(--u)*1.1) calc(var(--u)*2);}
 .countdown-clock{font-size:calc(var(--u)*7);}
 @media(max-height:720px){.offer h1 strong{font-size:calc(var(--u)*22)}.tagline{margin:calc(var(--u)*1) 0 calc(var(--u)*1.2)}.cta{height:calc(var(--u)*11)}}
-/* Valor máximo do bônus: destaque discreto logo abaixo do 100% */
+/* Destaque discreto logo abaixo do título */
 .cap-amount{display:inline-flex;align-items:baseline;gap:calc(var(--u)*1.2);margin-top:calc(var(--u)*1.2);padding:calc(var(--u)*.9) calc(var(--u)*3);border:1px solid rgba(255,213,46,.45);border-radius:999px;background:rgba(255,213,46,.08);color:#f3f7f4;font-size:calc(var(--u)*2.9);font-weight:700;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 0 calc(var(--u)*3) rgba(255,213,46,.12)}
 .cap-amount b{font-family:'Barlow Condensed',Impact,sans-serif;font-size:calc(var(--u)*4.6);font-weight:900;letter-spacing:.02em;color:var(--gold)}
 .cap-amount + .tagline{margin-top:calc(var(--u)*1.8)}
 @media(max-height:720px){.cap-amount{margin-top:calc(var(--u)*.8);padding:calc(var(--u)*.6) calc(var(--u)*2.6)}.cap-amount + .tagline{margin-top:calc(var(--u)*1.2)}}
 /* Natal: neve caindo sobre a foto, sempre atrás dos textos e do botão */
 .neve{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none;-webkit-mask-image:linear-gradient(#000 48%,transparent 72%);mask-image:linear-gradient(#000 48%,transparent 72%)}
+/* Gatilhos abaixo do botão */
+.gatilhos{position:absolute;z-index:2;left:calc(var(--u)*5);right:calc(var(--u)*5);bottom:calc(var(--u)*15);display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*1.8);list-style:none}
+.gatilhos li{display:flex;flex-direction:column;align-items:center;padding:calc(var(--u)*1.8) calc(var(--u)*1);border:1px solid rgba(255,213,46,.32);border-radius:calc(var(--u)*1.6);background:rgba(1,16,12,.82);text-align:center}
+.gatilhos svg{width:calc(var(--u)*5);height:calc(var(--u)*5);margin-bottom:calc(var(--u)*.9);fill:none;stroke:var(--gold);stroke-width:1.700;stroke-linejoin:round;stroke-linecap:round}
+.gatilhos b{font-size:calc(var(--u)*2.45);line-height:1.2;font-weight:800;color:#fff;white-space:nowrap}
+.gatilhos span{margin-top:calc(var(--u)*.4);font-size:calc(var(--u)*2.1);line-height:1.25;color:#b9cbc1}
 </style>
 <!-- Meta Pixel: dispara PageView, ViewContent e CliqueCTA para os 8 pixels -->
 <script>
@@ -122,18 +128,22 @@ footer{position:absolute;z-index:4;left:0;right:0;bottom:0;min-height:calc(var(-
  <canvas class="neve" id="neve" aria-hidden="true"></canvas>
  <header class="topbar"><a class="brand" href="#" aria-label="365 Internacional">365<span>internacional</span></a></header>
  <main class="offer">
-  <h1>Bônus de<strong>100%</strong></h1>
-  <p class="tagline">Seu primeiro passo merece <em>uma recepção especial.</em></p>
+  <h1>Voltamos mais<strong>fortes</strong>que nunca</h1>
+  <p class="tagline" style="margin-top:calc(var(--u)*2.4)">Temos um <em>presente especial</em> pra você aqui embaixo!</p>
   <div class="countdown" id="countdown" role="timer" aria-label="Tempo restante do contador">
    <div class="countdown-title">Condições de hoje válidas até 23h59</div>
    <div class="countdown-clock" aria-live="off"><span id="count-h">--</span><span class="colon">:</span><span id="count-m">--</span><span class="colon">:</span><span id="count-s">--</span></div>
    <div class="countdown-note" id="count-note">Horário de Brasília</div>
   </div>
-  <a class="cta" href="https://bit.ly/3YfLuLg" target="_blank" rel="noopener noreferrer" aria-label="Acessar a plataforma 365 Internacional">ACESSAR AGORA</a>
+  <a class="cta" href="https://365internacional.pro/r/SF5GUR" target="_blank" rel="noopener noreferrer" aria-label="Acessar a plataforma 365 Internacional">ACESSAR AGORA</a>
  </main>
- <p class="risk">Bônus limitado. Confira as regras, condições e informações legais antes de participar.</p>
+ <ul class="gatilhos">
+  <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7C9 7 7 6 7 4.500S11 2.500 12 7c1-4.500 5-4 5-2.500S15 7 12 7z"/></svg><b>Presente especial</b><span>esperando por você</span></li>
+  <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 5H4c0 3 1 5 3.500 5M17 5h3c0 3-1 5-3.500 5M12 14v4M8 20h8M10 18h4"/></svg><b>Futebol, NBA e tênis</b><span>tudo em um só lugar</span></li>
+  <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.500" width="10" height="19" rx="2"/><path d="M11 18.500h2"/></svg><b>Direto no celular</b><span>é só tocar e entrar</span></li>
+ </ul>
  <footer>
-  <div class="legal"><span>Acompanhe as informações dos eventos e consulte os termos e as informações legais da operação. </span></div>
+  <div class="legal"><span>Diversão é para maiores de idade.</span></div>
   <nav class="links" aria-label="Links institucionais"><button data-modal="sobre">Sobre</button><button data-modal="informacoes">Informações</button><button data-modal="contato">Contato</button><button data-modal="termos">Termos</button><button data-modal="privacidade">Privacidade</button><button data-modal="diretrizes">Diretrizes</button></nav>
  </footer>
  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="panel"><button class="close" aria-label="Fechar">×</button><h2 id="modal-title">Informações</h2><div id="modal-content"></div></div></div>
